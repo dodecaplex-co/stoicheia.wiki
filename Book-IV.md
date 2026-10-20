@@ -1,3 +1,5 @@
+*As of 19 October 2026: each release is described as tagged; `main` has moved on since.*
+
 **A pentagon in a circle.** Book IV's sixteen propositions fit rectilineal figures and circles to one another. Give Euclid a circle, and he draws in it and about it a triangle with the angles of any triangle you name, a square, and an equilateral and equiangular pentagon, and in it a hexagon, whose side is the radius, and a fifteen-angled figure. About and in each of the first three he draws a circle. None of Book IV is in Lean yet: it begins after the [consolidation release](Consolidation-Release).
 
 ## The pentagon, from Books II and III

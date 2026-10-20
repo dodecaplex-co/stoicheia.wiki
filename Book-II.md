@@ -1,3 +1,5 @@
+*As of 19 October 2026: each release is described as tagged; `main` has moved on since.*
+
 Where we would multiply, Book II sets out rectangles. What we write as (a + b)² = a² + b² + 2ab, [II.4](https://github.com/jackChallis/stoicheia/blob/main/book/II/04.md) states of a cut line: Euclid cuts a straight line AB at C, and the square on AB falls apart into the squares on AC and CB and two rectangles contained by AC, CB. The figure at a glance paints the two squares red and blue and the two rectangles yellow. Whether Book II is algebra in geometric dress has been argued since Sabetai Unguru's paper of 1975, and [the reading list](https://github.com/jackChallis/stoicheia/blob/main/docs/reading.md#was-book-ii-algebra) gives both sides. All fourteen propositions are proved in Lean beneath Heath's sentences, and the [`book-II` release](https://github.com/jackChallis/stoicheia/releases/tag/book-II) brought them out on 16 October 2026.
 
 ## How the book ends

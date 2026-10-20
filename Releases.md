@@ -1,3 +1,5 @@
+*As of 19 October 2026: each release is described as tagged; `main` has moved on since.*
+
 A release is a tag: the edition as it stood on its day, fixed, to cite, read or build on. There are three, one for each book, a day apart. `main` is the edition as it stands today, and the book pages here follow it.
 
 ## The three tags

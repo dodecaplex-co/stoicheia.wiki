@@ -1,3 +1,5 @@
+*As of 19 October 2026: each release is described as tagged; `main` has moved on since.*
+
 The next release has no tag and no date yet ([#38](https://github.com/jackChallis/stoicheia/issues/38)). It will publish Books I to III again, every statement that said less than Euclid widened to say what he says. Only the mixed angles of III.16 and III.31 may stay short, said plainly on their pages.
 
 **"If the segment AEB be applied to CFD."** So Euclid proves III.24, that similar segments of circles on equal straight lines are equal: he lays one segment on the other, A on C and AB along CD, and they coincide. The III.24 released with [Book III](Book-III) lays nothing down; it compares radii. The new proof builds Euclid's application point by point, assuming no motion beyond the superposition of I.4 and I.8. For each point P on E's side of AB, I.22 builds a triangle on CD, on F's side, with its other sides equal to AP and BP. I.7 fixes the third corner: no other point on that side has those distances from C and D.

@@ -1,3 +1,5 @@
+*As of 19 October 2026: each release is described as tagged; `main` has moved on since.*
+
 Book I opens with two circles, each drawn through the other's centre, and closes with Pythagoras' theorem and its converse. Heath sees three sections in it (vol. 1, p. 308): triangles, and how their sides and angles compare, up to I.26; parallels, from I.27; and from I.35 on, areas that are equal without being congruent.
 
 All 48 are proved in Lean, and the tag [`book-I`](https://github.com/jackChallis/stoicheia/releases/tag/book-I) keeps them as released on 15 October 2026. Start with [the definitions and postulates](https://github.com/jackChallis/stoicheia/blob/main/book/I/front.md) and [I.1](https://github.com/jackChallis/stoicheia/blob/main/book/I/01.md).
