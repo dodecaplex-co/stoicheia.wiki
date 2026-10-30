@@ -8,4 +8,4 @@
 - [Book IV](Book-IV) (planned)
 - [Releases](Releases): the tags, and what changed
 
-[The repository](https://github.com/jackChallis/stoicheia)
+[The repository](https://github.com/dodecaplex-co/stoicheia)
